@@ -69,7 +69,7 @@ python week10_MCP/hsk_mcp_server.py            # HSK 词汇 MCP 服务
 | RAG 学科知识库 | `week07_RAG/rag_qa.py`、`chroma_db/`、页面①「检索到的学科语料片段」 |
 | 双引擎 + 多步规划 | `week06_双引擎/llm.py`、`week11_智能体/planner_agent.py`、页面①引擎单选与四步输出 |
 | 工具调用 + MCP | `week09_工具调用/tool_agent.py`（白名单 AST）、`week10_MCP/hsk_mcp_server.py`、页面③ JSON 轨迹 |
-| 低代码智能体 | `week12_低代码/system_prompt.md`、`feedback_agent.py`、页面②三段式反馈 |
+| 低代码智能体 | `week12_低代码/system_prompt.md`、`week12_低代码/feedback_agent.py`、页面②三段式反馈 |
 | 情绪形象 + 小游戏 | `week13_小游戏/subject_game.html`、`faces/`、页面②/④表情切换 |
 | 多模态 + Streamlit 部署 | `week14_多模态/multimodal.py`、`week15_部署/app.py`、页面⑤与 `http://localhost:8501` |
 
